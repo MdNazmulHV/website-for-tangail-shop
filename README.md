@@ -11,3 +11,14 @@ Many good shops in Tangail do not exist online. Customers search on Google and F
 Shafol brings businesses that do not exist online, online, one by one. We build first, show the live site, and you pay only if you like it.
 
 Main site: https://shafol.dpdns.org
+
+## FAQ
+
+**What is this project?**
+A Shafol project showing how invisible Tangail shops get found online.
+
+**Is this a real shop website?**
+No. It is a demo and explanation site. The main Shafol site is https://shafol.dpdns.org
+
+**Can Shafol build a website for my shop?**
+Yes. Contact Shafol from the main site.
