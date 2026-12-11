@@ -1,6 +1,8 @@
 # Website for Tangail Shop
 ![Stars](https://img.shields.io/github/stars/MdNazmulHV/website-for-tangail-shop) ![Last commit](https://img.shields.io/github/last-commit/MdNazmulHV/website-for-tangail-shop)
 
+![Website for Tangail Shop preview](docs/preview.png)
+
 How invisible shops get found online. A Shafol project.
 
 Live site: https://mdnazmulhv.github.io/website-for-tangail-shop/
